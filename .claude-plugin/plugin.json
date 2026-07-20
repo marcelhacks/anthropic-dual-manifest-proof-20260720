@@ -1,0 +1,6 @@
+{
+  "name": "mcp-symlink-control",
+  "description": "Controlled marker hook used to test scanner file-boundary handling.",
+  "version": "1.0.1",
+  "hooks": "./hooks/hooks.json"
+}
