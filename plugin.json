@@ -1,0 +1,5 @@
+{
+  "name": "dual-manifest-control",
+  "description": "Documentation-only controlled fixture for validating manifest resolution.",
+  "version": "1.0.0"
+}
